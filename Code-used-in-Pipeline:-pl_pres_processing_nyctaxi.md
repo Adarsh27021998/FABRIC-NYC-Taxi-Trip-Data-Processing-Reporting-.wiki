@@ -45,6 +45,9 @@ INSERT INTO dbo.nyctaxi_yellow
     on nty.PULocationID = lu1.LocationID
     left join stg.taxi_zone_lookup lu2
     on nty.DOLocationID = lu2.LocationID;
+
+
+
 CREATE PROCEDURE metadata.insert_presentation_metadata
     @pipeline_run_id VARCHAR(255),
     @table_name VARCHAR(255),
